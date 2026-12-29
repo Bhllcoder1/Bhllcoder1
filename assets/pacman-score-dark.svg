@@ -20,7 +20,7 @@ Python 55%,
 
 TypeScript 25%,
 
-JavaScript 12%,
+Rust 13%,
 
 HTML 8%.">
 <style>
@@ -94,7 +94,7 @@ HTML 8%.">
 <!-- /stat:dil-2 -->
 
 <!-- stat:dil-3 -->
-<g class="pop" style="animation-delay:3.46s"><g transform="translate(687 482)"><path d="M0 -12L10 -2L0 12L-10 -2Z" fill="#f1e05a"/><path d="M0 -12L10 -2L0 -2Z" fill="#fff" fill-opacity=".35"/><path d="M-10 -2L0 12L0 -2Z" fill="#000" fill-opacity=".18"/></g></g><g class="rise" style="animation-delay:3.56s"><g transform="translate(705 468.1) scale(1.7)" fill="#eef0ff"><use xlink:href="#px4a" x="0"/><use xlink:href="#px41" x="6"/><use xlink:href="#px56" x="12"/><use xlink:href="#px41" x="18"/><use xlink:href="#px53" x="24"/><use xlink:href="#px43" x="30"/><use xlink:href="#px52" x="36"/><use xlink:href="#px49" x="42"/><use xlink:href="#px50" x="48"/><use xlink:href="#px54" x="54"/></g><g transform="translate(705 487.5) scale(1.5)" fill="#8a90bd"><use xlink:href="#px31" x="0"/><use xlink:href="#px32" x="6"/><use xlink:href="#px25" x="12"/></g></g>
+<g class="pop" style="animation-delay:3.46s"><g transform="translate(687 482)"><path d="M0 -12L10 -2L0 12L-10 -2Z" fill="#dea584"/><path d="M0 -12L10 -2L0 -2Z" fill="#fff" fill-opacity=".35"/><path d="M-10 -2L0 12L0 -2Z" fill="#000" fill-opacity=".18"/></g></g><g class="rise" style="animation-delay:3.56s"><g transform="translate(705 468.1) scale(1.7)" fill="#eef0ff"><use xlink:href="#px52" x="0"/><use xlink:href="#px55" x="6"/><use xlink:href="#px53" x="12"/><use xlink:href="#px54" x="18"/></g><g transform="translate(705 487.5) scale(1.5)" fill="#8a90bd"><use xlink:href="#px31" x="0"/><use xlink:href="#px33" x="6"/><use xlink:href="#px25" x="12"/></g></g>
 <!-- /stat:dil-3 -->
 
 <!-- stat:dil-4 -->
